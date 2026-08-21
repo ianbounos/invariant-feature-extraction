@@ -5,7 +5,7 @@
 #
 # NOTE ON SCOPE: this script does NOT reproduce Figure 4 of the paper
 # (the conditional-correlation curves lambda -> ||Corr(W_lambda, Z | Y)||_F,
-# fig:multirep_lambda). That figure was produced separately by E. Tabak in
+# fig:multirep_lambda). That figure was produced separately in
 # MATLAB (see matlab/ folder / README for details). This script is kept as
 # a complementary finite-sample diagnostic with the same dimensions: for
 # many random train/test covariance-shift pairs, it selects the smallest
