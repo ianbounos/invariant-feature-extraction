@@ -134,7 +134,7 @@ for j_run=1:n_runs
         hold off
         xlabel('\lambda')
         ylabel('Relative MSE')
-        title('Blue: in sample, red: in target, dotted: using not W but the full X')
+        title('Blue: in source, red: in target, dotted: using not W but the full X')
 
     else
         figure(2)
@@ -152,7 +152,7 @@ for j_run=1:n_runs
             hold off
             xlabel('\lambda')
             ylabel('Relative MSE')
-            title('Magenta and blue: in sample with and without weights, red: in target, dotted: using not W but the full X')
+            title('Magenta and blue: in source with and without weights, red: in target, dotted: using not W but the full X')
         end
 
     end
