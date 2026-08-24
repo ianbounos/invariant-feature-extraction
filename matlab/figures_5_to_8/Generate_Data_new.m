@@ -1,5 +1,7 @@
 % Generates data
 
+rng(42);
+
 % Dimensions of things.
 
 d_y = 3; d_z=4; d_s=5; dr_yz=min(d_y,d_z); dr_ys=min(d_y,d_s); dr_zs=min(d_z,d_s); d_x = 20;
