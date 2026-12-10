@@ -172,7 +172,10 @@ ols_error_extended <- function(Sigma_test, Sigma_train, M, include_confounder = 
     }
     if (det(W_var) < tol) stop("Var(W) is singular")
     if (is.null(beta)) beta <- solve(W_var, W_Y_cov)
-    mse <- Sigma_YY - t(W_Y_cov) %*% beta
+    # MSE of the predictor beta'W under Sigma. Note: the shortcut
+    # Sigma_YY - Cov(W,Y)'beta is only valid when beta is the optimal
+    # coefficient for this same Sigma (i.e. in source), not in target.
+    mse <- Sigma_YY - 2 * t(W_Y_cov) %*% beta + t(beta) %*% W_var %*% beta
     list(mse = as.numeric(mse), beta = beta)
   }
 
