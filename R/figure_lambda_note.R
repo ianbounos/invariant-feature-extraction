@@ -1,9 +1,16 @@
 # figure_lambda_note.R
 #
-# Reproduces Figure `fig:lambda` of the short note (Section "Evidence",
-# first paragraph): source and target relative MSE of the barycentric
-# feature as a function of lambda, plus the conditional correlation
-# |Corr(W, Z | Y)| in the source.
+# Reproduces Figure `fig:lambda` of the short note (Overleaf project
+# "Notas Transporte Optimo y Causalidad", file Note version/note_main.tex,
+# Section "Evidence", Experiment 1): source and target relative MSE of the
+# barycentric feature as a function of lambda, plus the conditional
+# correlation |Corr(W, Z | Y)| in the source.
+#
+# How the numbers reach the paper: the CSV written below is pasted
+# verbatim into note_main.tex inside \pgfplotstableread{...}\figlambdadata.
+# If this script is changed and rerun, paste the new CSV there again.
+#
+# Run from the repository root:  Rscript R/figure_lambda_note.R
 #
 # This experiment is NOT the population experiment of Table 1 (that one
 # uses the two-feature toy model; see population_experiment.R). Here:
