@@ -11,6 +11,8 @@ by `alpha`/`beta`.
 
 | in the paper | pipeline | script | output |
 |---|---|---|---|
+| Short note (Overleaf: `Note version/note_main.tex`), Figure `fig:lambda`, Experiment 1 | R | `R/figure_lambda_note.R` | `output/tables/fig_lambda_note.csv`, pasted verbatim into the .tex as `\pgfplotstableread{...}\figlambdadata` |
+| Short note, Experiment 2 (42% / 31% / 27%) | R | `R/population_experiment.R` | same run as Table 1 |
 | Table 1 | R | `R/population_experiment.R` | `results/population_experiment.RData` |
 | Figure 1 (scatterplot, best MSE) | R | `R/population_experiment.R` | `figures/scatter_barycentric_vs_anchor.pdf` |
 | Figure 2 (Frobenius distance boxplot) | R | `R/population_experiment.R` | `figures/boxplot_frobenius_by_method.pdf` |
@@ -53,6 +55,7 @@ covariance matrix).
 │   ├── install_packages.R             installs ggplot2, dplyr
 │   ├── functions_core.R               closed-form barycentric extractor + Anchor regression
 │   ├── population_experiment.R        Table 1, Figures 1-2
+│   ├── figure_lambda_note.R           short note, Figure fig:lambda
 │   ├── experiment_A_finite_sample.R   supplementary finite-sample check
 │   └── pm25/
 │       ├── 01_load_data.R
